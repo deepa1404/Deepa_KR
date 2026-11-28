@@ -16,7 +16,7 @@
 - 📚 Improving my **Data Structures & Algorithms** skills
 - 🎯 Goal: Become a Professional Software Developer
 - 📺 I am  YouTuber
-- 📫 Email: **deepa14@gmail.com**
+- 📫 Email: **krdeepa12@gmail.com**
 
 ---
 
